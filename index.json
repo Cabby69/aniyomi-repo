@@ -164,126 +164,6 @@
         ]
       },
       {
-        "name": "haho.moe",
-        "packageName": "eu.kanade.tachiyomi.animeextension.en.hahomoe",
-        "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/apk/aniyomi-en.hahomoe-v16.12.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.en.hahomoe.png"
-        },
-        "extensionLib": "16",
-        "versionCode": "12",
-        "versionName": "16.12",
-        "contentWarning": "CONTENT_WARNING_NSFW",
-        "sources": [
-          {
-            "id": "3727306173180829340",
-            "name": "haho.moe",
-            "language": "en",
-            "homeUrl": "https://haho.moe"
-          }
-        ]
-      },
-      {
-        "name": "HentaiHaven",
-        "packageName": "eu.kanade.tachiyomi.animeextension.en.hentaihaven",
-        "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/apk/aniyomi-en.hentaihaven-v16.10.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.en.hentaihaven.png"
-        },
-        "extensionLib": "16",
-        "versionCode": "10",
-        "versionName": "16.10",
-        "contentWarning": "CONTENT_WARNING_NSFW",
-        "sources": [
-          {
-            "id": "1700779054663752842",
-            "name": "HentaiHaven",
-            "language": "en",
-            "homeUrl": "https://hentaihaven.xxx"
-          }
-        ]
-      },
-      {
-        "name": "HentaiMama",
-        "packageName": "eu.kanade.tachiyomi.animeextension.en.hentaimama",
-        "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/apk/aniyomi-en.hentaimama-v16.10.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.en.hentaimama.png"
-        },
-        "extensionLib": "16",
-        "versionCode": "10",
-        "versionName": "16.10",
-        "contentWarning": "CONTENT_WARNING_NSFW",
-        "sources": [
-          {
-            "id": "8058423919997530503",
-            "name": "HentaiMama",
-            "language": "en",
-            "homeUrl": "https://hentaimama.io"
-          }
-        ]
-      },
-      {
-        "name": "HexaWatch",
-        "packageName": "eu.kanade.tachiyomi.animeextension.en.hexawatch",
-        "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/apk/aniyomi-en.hexawatch-v16.10.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.en.hexawatch.png"
-        },
-        "extensionLib": "16",
-        "versionCode": "10",
-        "versionName": "16.10",
-        "contentWarning": "CONTENT_WARNING_MIXED",
-        "sources": [
-          {
-            "id": "8787688252737895237",
-            "name": "HexaWatch",
-            "language": "en",
-            "homeUrl": "https://hexa.su"
-          }
-        ]
-      },
-      {
-        "name": "Hstream",
-        "packageName": "eu.kanade.tachiyomi.animeextension.en.hstream",
-        "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/apk/aniyomi-en.hstream-v16.14.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.en.hstream.png"
-        },
-        "extensionLib": "16",
-        "versionCode": "14",
-        "versionName": "16.14",
-        "contentWarning": "CONTENT_WARNING_NSFW",
-        "sources": [
-          {
-            "id": "8733115911403916257",
-            "name": "Hstream",
-            "language": "en",
-            "homeUrl": "https://hstream.moe"
-          }
-        ]
-      },
-      {
-        "name": "Oppai Stream",
-        "packageName": "eu.kanade.tachiyomi.animeextension.en.oppaistream",
-        "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/apk/aniyomi-en.oppaistream-v16.8.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.en.oppaistream.png"
-        },
-        "extensionLib": "16",
-        "versionCode": "8",
-        "versionName": "16.8",
-        "contentWarning": "CONTENT_WARNING_NSFW",
-        "sources": [
-          {
-            "id": "1938195875614354298",
-            "name": "Oppai Stream",
-            "language": "en",
-            "homeUrl": "https://oppai.stream"
-          }
-        ]
-      },
-      {
         "name": "Anime Saturn",
         "packageName": "eu.kanade.tachiyomi.animeextension.it.animesaturn",
         "resources": {
@@ -387,6 +267,26 @@
             "name": "HentaiWorld",
             "language": "it",
             "homeUrl": "https://www.hentaiworld.me"
+          }
+        ]
+      },
+      {
+        "name": "pornhd3x",
+        "packageName": "eu.kanade.tachiyomi.animeextension.it.pornhd3x",
+        "resources": {
+          "apkUrl": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/apk/aniyomi-it.pornhd3x-v16.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.it.pornhd3x.png"
+        },
+        "extensionLib": "16",
+        "versionCode": "1",
+        "versionName": "16.1",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "1896344044444231451",
+            "name": "pornhd3x",
+            "language": "it",
+            "homeUrl": "https://www9.pornhd3x.tv"
           }
         ]
       }
