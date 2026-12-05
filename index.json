@@ -9,104 +9,6 @@
   "extensionList": {
     "extensions": [
       {
-        "name": "StreamingCommunity",
-        "packageName": "eu.kanade.tachiyomi.animeextension.all.streamingcommunity",
-        "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/apk/aniyomi-all.streamingcommunity-v14.25.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.all.streamingcommunity.png"
-        },
-        "extensionLib": "14",
-        "versionCode": "25",
-        "versionName": "14.25",
-        "contentWarning": "CONTENT_WARNING_SAFE",
-        "sources": [
-          {
-            "id": "665657603807796138",
-            "name": "StreamingUnity (Movie)",
-            "language": "en",
-            "homeUrl": "https://streamingunity.fun"
-          },
-          {
-            "id": "502708102217708509",
-            "name": "StreamingUnity (Movie)",
-            "language": "it",
-            "homeUrl": "https://streamingunity.fun"
-          },
-          {
-            "id": "349088835984594821",
-            "name": "StreamingUnity (Tv)",
-            "language": "en",
-            "homeUrl": "https://streamingunity.fun"
-          },
-          {
-            "id": "7246470104959245892",
-            "name": "StreamingUnity (Tv)",
-            "language": "it",
-            "homeUrl": "https://streamingunity.fun"
-          }
-        ]
-      },
-      {
-        "name": "Xnxx",
-        "packageName": "eu.kanade.tachiyomi.animeextension.all.xnxx",
-        "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/apk/aniyomi-all.xnxx-v14.4.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.all.xnxx.png"
-        },
-        "extensionLib": "14",
-        "versionCode": "4",
-        "versionName": "14.4",
-        "contentWarning": "CONTENT_WARNING_NSFW",
-        "sources": [
-          {
-            "id": "1853973586604481267",
-            "name": "Xnxx",
-            "language": "all",
-            "homeUrl": "https://www.xnxx.com"
-          }
-        ]
-      },
-      {
-        "name": "Xvideos",
-        "packageName": "eu.kanade.tachiyomi.animeextension.all.xvideos",
-        "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/apk/aniyomi-all.xvideos-v14.4.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.all.xvideos.png"
-        },
-        "extensionLib": "14",
-        "versionCode": "4",
-        "versionName": "14.4",
-        "contentWarning": "CONTENT_WARNING_NSFW",
-        "sources": [
-          {
-            "id": "8016727706963226859",
-            "name": "Xvideos",
-            "language": "all",
-            "homeUrl": "https://www.xvideos.com"
-          }
-        ]
-      },
-      {
-        "name": "ANIMEWORLD.tv",
-        "packageName": "eu.kanade.tachiyomi.animeextension.it.animeworld",
-        "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/apk/aniyomi-it.animeworld-v16.62.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.it.animeworld.png"
-        },
-        "extensionLib": "16",
-        "versionCode": "62",
-        "versionName": "16.62",
-        "contentWarning": "CONTENT_WARNING_SAFE",
-        "sources": [
-          {
-            "id": "6601315231151625432",
-            "name": "ANIMEWORLD.tv",
-            "language": "it",
-            "homeUrl": "https://www.animeworld.ac"
-          }
-        ]
-      },
-      {
         "name": "HentaiWorld",
         "packageName": "eu.kanade.tachiyomi.animeextension.it.hentaiworld",
         "resources": {
@@ -127,40 +29,40 @@
         ]
       },
       {
-        "name": "newpornads",
+        "name": "NewPornAds",
         "packageName": "eu.kanade.tachiyomi.animeextension.it.newpornads",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/apk/aniyomi-it.newpornads-v16.4.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/apk/aniyomi-it.newpornads-v16.5.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.it.newpornads.png"
         },
         "extensionLib": "16",
-        "versionCode": "4",
-        "versionName": "16.4",
+        "versionCode": "5",
+        "versionName": "16.5",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
             "id": "2369504175974800323",
-            "name": "newpornads",
+            "name": "NewPornAds",
             "language": "it",
             "homeUrl": "https://new-porn-ads.com"
           }
         ]
       },
       {
-        "name": "okxxx",
+        "name": "OKxxx",
         "packageName": "eu.kanade.tachiyomi.animeextension.it.okxxx",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/apk/aniyomi-it.okxxx-v16.4.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/apk/aniyomi-it.okxxx-v16.5.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.it.okxxx.png"
         },
         "extensionLib": "16",
-        "versionCode": "4",
-        "versionName": "16.4",
+        "versionCode": "5",
+        "versionName": "16.5",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
             "id": "8556348165700385149",
-            "name": "okxxx",
+            "name": "OKxxx",
             "language": "it",
             "homeUrl": "https://okxxx.cam"
           }
