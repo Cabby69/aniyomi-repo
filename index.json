@@ -9,6 +9,26 @@
   "extensionList": {
     "extensions": [
       {
+        "name": "Hentai Saturn",
+        "packageName": "eu.kanade.tachiyomi.animeextension.it.hentaisaturn",
+        "resources": {
+          "apkUrl": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/apk/aniyomi-it.hentaisaturn-v15.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.it.hentaisaturn.png"
+        },
+        "extensionLib": "15",
+        "versionCode": "1",
+        "versionName": "15.1",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "5832452298268268088",
+            "name": "HentaiSaturn",
+            "language": "it",
+            "homeUrl": "https://www.hentaisaturn.tv/"
+          }
+        ]
+      },
+      {
         "name": "HentaiWorld",
         "packageName": "eu.kanade.tachiyomi.animeextension.it.hentaiworld",
         "resources": {
