@@ -127,7 +127,7 @@
         ]
       },
       {
-        "name": "pornhd3x",
+        "name": "newpornads",
         "packageName": "eu.kanade.tachiyomi.animeextension.it.newpornads",
         "resources": {
           "apkUrl": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/apk/aniyomi-it.newpornads-v16.1.apk",
@@ -139,19 +139,19 @@
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
-            "id": "1896344044444231451",
-            "name": "pornhd3x",
+            "id": "2369504175974800323",
+            "name": "newpornads",
             "language": "it",
             "homeUrl": "https://new-porn-ads.com"
           }
         ]
       },
       {
-        "name": "pornhd3x",
-        "packageName": "eu.kanade.tachiyomi.animeextension.it.pornhd3x",
+        "name": "okxxx",
+        "packageName": "eu.kanade.tachiyomi.animeextension.it.okxxx",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/apk/aniyomi-it.pornhd3x-v16.3.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.it.pornhd3x.png"
+          "apkUrl": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/apk/aniyomi-it.okxxx-v16.3.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.it.okxxx.png"
         },
         "extensionLib": "16",
         "versionCode": "3",
@@ -159,8 +159,8 @@
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
-            "id": "1896344044444231451",
-            "name": "pornhd3x",
+            "id": "8556348165700385149",
+            "name": "okxxx",
             "language": "it",
             "homeUrl": "https://okxxx.cam"
           }
