@@ -9,38 +9,38 @@
   "extensionList": {
     "extensions": [
       {
-        "name": "StreamingCommunity",
+        "name": "StreamComSim",
         "packageName": "eu.kanade.tachiyomi.animeextension.all.streamingcommunity",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/apk/aniyomi-all.streamingcommunity-v16.28.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/apk/aniyomi-all.streamingcommunity-v16.29.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.all.streamingcommunity.png"
         },
         "extensionLib": "16",
-        "versionCode": "28",
-        "versionName": "16.28",
+        "versionCode": "29",
+        "versionName": "16.29",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
             "id": "665657603807796138",
-            "name": "StreamingUnity (Movie)",
+            "name": "StreamComSim (Movie)",
             "language": "en",
             "homeUrl": "https://hd.streaming-community.dating"
           },
           {
             "id": "502708102217708509",
-            "name": "StreamingUnity (Movie)",
+            "name": "StreamComSim (Movie)",
             "language": "it",
             "homeUrl": "https://hd.streaming-community.dating"
           },
           {
             "id": "349088835984594821",
-            "name": "StreamingUnity (Tv)",
+            "name": "StreamComSim (Tv)",
             "language": "en",
             "homeUrl": "https://hd.streaming-community.dating"
           },
           {
             "id": "7246470104959245892",
-            "name": "StreamingUnity (Tv)",
+            "name": "StreamComSim (Tv)",
             "language": "it",
             "homeUrl": "https://hd.streaming-community.dating"
           }
