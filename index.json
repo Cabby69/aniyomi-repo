@@ -9,44 +9,6 @@
   "extensionList": {
     "extensions": [
       {
-        "name": "StreamComSim",
-        "packageName": "eu.kanade.tachiyomi.animeextension.all.streamingcommunity",
-        "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/apk/aniyomi-all.streamingcommunity-v16.30.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.all.streamingcommunity.png"
-        },
-        "extensionLib": "16",
-        "versionCode": "30",
-        "versionName": "16.30",
-        "contentWarning": "CONTENT_WARNING_SAFE",
-        "sources": [
-          {
-            "id": "665657603807796138",
-            "name": "StreamComSim (Movie)",
-            "language": "en",
-            "homeUrl": "https://hd.streaming-community.dating"
-          },
-          {
-            "id": "502708102217708509",
-            "name": "StreamComSim (Movie)",
-            "language": "it",
-            "homeUrl": "https://hd.streaming-community.dating"
-          },
-          {
-            "id": "349088835984594821",
-            "name": "StreamComSim (Tv)",
-            "language": "en",
-            "homeUrl": "https://hd.streaming-community.dating"
-          },
-          {
-            "id": "7246470104959245892",
-            "name": "StreamComSim (Tv)",
-            "language": "it",
-            "homeUrl": "https://hd.streaming-community.dating"
-          }
-        ]
-      },
-      {
         "name": "Hentai Saturn",
         "packageName": "eu.kanade.tachiyomi.animeextension.it.hentaisaturn",
         "resources": {
